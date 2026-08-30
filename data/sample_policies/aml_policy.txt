@@ -1,0 +1,66 @@
+ANTI-MONEY LAUNDERING (AML) POLICY
+Document ID: AML-POL-2026-01
+Effective Date: January 1, 2026
+Owner: Financial Crimes Compliance Office
+
+1. PURPOSE
+This policy establishes the minimum standards for detecting, preventing, and reporting
+money laundering and terrorist financing activity across all business lines. It applies to
+every employee, contractor, and third-party vendor who has access to customer
+transaction data or customer onboarding systems.
+
+2. CUSTOMER RISK RATING
+2.1 Every customer must be assigned a risk rating of Low, Medium, or High at onboarding
+and re-assessed at least once every 12 months for Medium risk customers and once every
+6 months for High risk customers.
+2.2 Factors that elevate a customer to High risk include: politically exposed person (PEP)
+status, cash-intensive business type, transactions with jurisdictions on the sanctions
+watch list, and beneficial ownership structures involving more than two layers of
+corporate entities.
+2.3 High risk customers require Enhanced Due Diligence (EDD), including source-of-funds
+verification and senior management sign-off before account activation.
+
+3. TRANSACTION MONITORING
+3.1 All transactions above CAD 10,000 must be automatically screened by the transaction
+monitoring system within 24 hours of settlement.
+3.2 Structuring behavior — defined as multiple transactions just below the CAD 10,000
+reporting threshold within a 5-business-day window — must trigger an automatic alert.
+3.3 Alerts must be triaged by a Level 1 analyst within 2 business days. Alerts scored above
+the high-risk threshold (as defined in the Model Risk Appendix) must be escalated to a
+Level 2 investigator within 24 hours.
+3.4 Every escalated alert must be documented with: the transaction pattern observed, the
+model score and contributing features, the analyst's rationale, and the final disposition
+(cleared, monitored, or referred to Financial Crimes Investigation Unit).
+
+4. SUSPICIOUS TRANSACTION REPORTING (STR)
+4.1 Where reasonable grounds exist to suspect a transaction is related to money
+laundering or terrorist financing, a Suspicious Transaction Report must be filed with
+FINTRAC within 30 calendar days of the initial detection of the fact that led to the
+suspicion.
+4.2 Employees must never disclose to a customer, directly or indirectly, that an STR has
+been filed or is being considered ("tipping off" is strictly prohibited).
+4.3 Records supporting an STR filing must be retained for a minimum of 5 years.
+
+5. MODEL GOVERNANCE FOR AI/ML MONITORING SYSTEMS
+5.1 Any machine learning model used for transaction risk scoring must undergo independent
+model validation before production deployment, covering data quality, feature
+stability, back-testing accuracy, and fairness/bias testing across protected customer
+segments.
+5.2 Generative AI systems used to summarize or explain flagged transactions to
+investigators must cite the specific transaction records and policy sections used to
+generate the explanation. Explanations must not be treated as a substitute for analyst
+judgment and must be reviewed before any regulatory filing decision is made.
+5.3 Model performance (true positive rate, false positive rate, alert volume) must be
+reviewed quarterly by the Model Risk Committee, with any material drift reported to the
+Chief Compliance Officer within 5 business days.
+
+6. TRAINING
+6.1 All employees in scope of this policy must complete AML training within 30 days of
+hire and annually thereafter.
+6.2 Employees in transaction monitoring or investigation roles must complete an
+additional advanced AML/typologies training course annually.
+
+7. RECORD RETENTION
+All customer identification records, transaction records, and STR-related documentation
+must be retained for a minimum of 5 years from the date of the last transaction or account
+closure, whichever is later.

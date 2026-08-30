@@ -1,0 +1,43 @@
+KNOW YOUR CUSTOMER (KYC) POLICY
+Document ID: KYC-POL-2026-02
+Effective Date: January 1, 2026
+Owner: Financial Crimes Compliance Office
+
+1. PURPOSE
+This policy defines the minimum identification, verification, and ongoing monitoring
+requirements for all customers prior to and during a business relationship.
+
+2. CUSTOMER IDENTIFICATION PROGRAM (CIP)
+2.1 Before opening an account, the institution must collect and verify: full legal name,
+date of birth, residential address, and a government-issued photo identification number.
+2.2 For business entities, the institution must identify all beneficial owners holding 25%
+or more equity or voting rights, and at least one individual with significant control over
+the entity.
+2.3 Identity verification must be completed using a reliable, independent source document,
+data, or a combination of both, before the account is activated for transactions.
+
+3. ONGOING DUE DILIGENCE
+3.1 Customer information must be refreshed at intervals proportional to risk rating: every
+6 months for High risk, 12 months for Medium risk, and 36 months for Low risk customers.
+3.2 Material changes in customer behavior — such as a sudden increase in transaction
+volume inconsistent with the stated occupation or business purpose — must trigger a
+re-assessment of the customer's risk rating outside the normal review cycle.
+
+4. POLITICALLY EXPOSED PERSONS (PEP)
+4.1 All new and existing customers must be screened against a current PEP and sanctions
+list at onboarding and on an ongoing basis, no less frequently than daily for the
+sanctions list.
+4.2 A confirmed domestic or foreign PEP match automatically results in a High risk rating
+and mandatory Enhanced Due Diligence, including source-of-wealth verification.
+
+5. SANCTIONS SCREENING
+5.1 All customers and counterparties must be screened against applicable sanctions lists,
+including those maintained by OSFI, OFAC, and the United Nations, before onboarding and
+before processing any wire transfer.
+5.2 A true positive sanctions match requires the transaction to be frozen immediately and
+reported to the appropriate regulatory body within the timeframe specified by applicable
+law.
+
+6. RECORD KEEPING
+All KYC records, including identification documents and risk assessments, must be
+retained for a minimum of 5 years following the end of the business relationship.

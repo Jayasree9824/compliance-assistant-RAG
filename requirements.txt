@@ -1,0 +1,24 @@
+# --- Core RAG pipeline ---
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+pypdf==4.3.1
+
+# --- LLM providers (install the one(s) you use) ---
+anthropic==0.34.2
+openai==1.44.0
+
+# --- API + UI ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+streamlit==1.38.0
+pydantic==2.9.1
+
+# --- Config ---
+python-dotenv==1.0.1
+
+# --- Dev / testing ---
+pytest==8.3.2
+httpx==0.27.2
+black==24.8.0
+ruff==0.6.4

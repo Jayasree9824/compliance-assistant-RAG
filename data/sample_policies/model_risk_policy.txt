@@ -1,0 +1,43 @@
+MODEL RISK MANAGEMENT POLICY (AI/ML SYSTEMS)
+Document ID: MRM-POL-2026-03
+Effective Date: January 1, 2026
+Owner: Model Risk Management Office
+
+1. PURPOSE
+This policy governs the development, validation, deployment, and monitoring of all
+statistical, machine learning, and generative AI models used in risk, compliance, and
+commercial decision-making.
+
+2. MODEL RISK TIERING
+2.1 Models are tiered by potential impact: Tier 1 (direct regulatory reporting or capital
+impact), Tier 2 (material business decisions without direct regulatory impact), and Tier 3
+(exploratory or advisory use only).
+2.2 Tier 1 models, including AML transaction scoring models, require full independent
+validation, executive sign-off, and annual re-validation.
+
+3. GENERATIVE AI AND LARGE LANGUAGE MODEL CONTROLS
+3.1 Any Generative AI or LLM-based system used to support risk, compliance, or customer
+decisions must implement retrieval-augmented generation with source citation whenever the
+output is used to justify a decision, rather than relying on model-internal knowledge
+alone.
+3.2 LLM outputs must be evaluated for hallucination rate, groundedness (i.e., whether
+claims are supported by retrieved source documents), and refusal behavior on
+out-of-scope or adversarial prompts, prior to production deployment.
+3.3 A human-in-the-loop review is mandatory before any LLM-generated explanation or
+recommendation is used to support a regulatory filing, credit decision, or customer-facing
+communication.
+3.4 Guardrails must be implemented to prevent the system from: disclosing personally
+identifiable information (PII) beyond what is required for the task, generating advice
+that constitutes tipping off under AML regulations, and answering questions unrelated to
+the approved use case scope.
+
+4. MONITORING AND DRIFT
+4.1 Production models must be monitored monthly for input data drift, output distribution
+drift, and degradation in key performance metrics relative to validation baselines.
+4.2 Any drift exceeding the tolerance thresholds defined in the model's validation report
+must trigger a review by the Model Risk Committee within 10 business days.
+
+5. DOCUMENTATION
+5.1 Every model must maintain a model card documenting: intended use, training data
+sources, known limitations, performance metrics, and the date and outcome of its most
+recent validation.
